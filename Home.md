@@ -1,4 +1,4 @@
-Welcome to <strong>QuickEval</strong> wiki
+# Welcome to <strong>QuickEval</strong> wiki
 
 ![](http://i.imgur.com/NM08JLj.png)
 
@@ -9,12 +9,12 @@ QuickEval is a web application for carrying out psychometric scaling experiments
 ***
 
 
-#  Setup Guide
+## Setup Guide
 (coming soon)
 
 
-# Technical Documentation
+## Technical Documentation
 (coming soon)
 
-# License
+## License
 (coming soon)
