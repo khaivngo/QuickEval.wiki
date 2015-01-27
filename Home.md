@@ -23,3 +23,10 @@ QuickEval is a web application for carrying out psychometric scaling experiments
 
 ## License
 QuickEval is a free open-source software and is licensed under the GPLv2 license.
+
+
+***
+Links:
+* [Hosting of QuickEval at Gjøvik University College](http://www.ansatt.hig.no/mariusp/quick/index.php)
+* [Gjøvik University College](http://english.hig.no/)
+* [The Norwegian Colour and Visual Computing Laboratory](https://www.colorlab.no/)
